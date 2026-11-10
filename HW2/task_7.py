@@ -9,7 +9,9 @@ def remove_duplicates(arr):
             slow += 1
             arr[slow] = arr[fast]
 
-    del arr[slow + 1:]
+    while len(arr) > slow + 1:
+        arr.pop()
+
     return arr
 
 
